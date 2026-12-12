@@ -12,7 +12,9 @@
 
 ### Linux System Administration · Networking · Cybersecurity
 
-Técnico Superior Systems Administration (ASIR) and Técnico Superior Application Development (DAI), with more than 15 years of professional experience in the energy sector. I am developing my technical career in GNU/Linux system administration, networking and cybersecurity.
+Técnico Superior Administración de Sistemas Informáticos and Técnico Superior Desarrollo de Aplicaciones Informáticas, 
+with more than 15 years of professional experience in the energy sector. I am developing my technical career in 
+GNU/Linux system administration, networking and cybersecurity.
 
 I enjoy understanding how systems work internally, experimenting in practical labs and documenting what I learn.
 
@@ -37,7 +39,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 | Project | Description |
 |---|---|
 | [Cyberlabs](https://github.com/itorreiroc/cyberlabs) | Practical labs in cybersecurity and Linux systems administration. |
-| [Wireshark – BTJA exercise](https://github.com/itorreiroc/ciberlabs/tree/main/wireshark/ejercicio-BTJA) | Network traffic analysis and protocol inspection. |
+| [Wireshark – BTJA exercise Blue Team Security](https://github.com/itorreiroc/ciberlabs/tree/main/wireshark/ejercicio-BTJA) | Network traffic analysis and protocol inspection. |
 
 <!-- When the scripts repository is public, add it as a new row in this table. -->
 
