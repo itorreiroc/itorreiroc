@@ -38,7 +38,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 | Project | Description |
 |---|---|
 | [Cyberlabs](https://github.com/itorreiroc/cyberlabs) | Practical labs in cybersecurity and Linux systems administration. |
-| [Wireshark – BTJA exercise Blue Team Security](https://github.com/itorreiroc/ciberlabs/tree/main/wireshark/ejercicio-BTJA) | Network traffic analysis and protocol inspection. |
+| [BTJA Exercises Blue Team Security](https://github.com/itorreiroc/cyberlabs/tree/main/BTJA) | Network traffic analysis and protocol inspection. |
 | [Netfilter - nftables](https://github.com/itorreiroc/cyberlabs/tree/main/nftables) | Low level firewall using nftables, conntrack and Netfilter, the Linux kernel intregrated packet filtering system. |
 
 <!-- When the scripts repository is public, add it as a new row in this table. -->
