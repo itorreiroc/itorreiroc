@@ -22,8 +22,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 
 - GNU/Linux system administration
 - Networking
-- Blue Team Security
-- Linux security and hardening
+- Cybersecurity
 - Hands-on labs and technical documentation
 
 ## 🛠️ Technologies & tools
@@ -32,7 +31,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vim&perline=8" alt="Linux, Bash, Docker, Git, and Vim">
 </p>
 
-**Also working with:** `Wireshark` · `tcpdump` · `Netfilter` · `nftables` · `conntrack` · `LXC` · `KVM` · `TCP/IP` · `SSH`
+**Also working with:** `Wireshark` · `tcpdump` · `Netfilter` · `nftables` · `LXC` · `KVM` · `SSH`
 
 ## 🔬 Technical labs & projects
 
@@ -40,6 +39,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 |---|---|
 | [Cyberlabs](https://github.com/itorreiroc/cyberlabs) | Practical labs in cybersecurity and Linux systems administration. |
 | [Wireshark – BTJA exercise Blue Team Security](https://github.com/itorreiroc/ciberlabs/tree/main/wireshark/ejercicio-BTJA) | Network traffic analysis and protocol inspection. |
+| [Netfilter - nftables](https://github.com/itorreiroc/cyberlabs/tree/main/security/nftables/firewall-vps) | Low level firewall using nftables, conntrack and Netfilter, the Linux kernel intregrated packet filtering system. |
 
 <!-- When the scripts repository is public, add it as a new row in this table. -->
 
