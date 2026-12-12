@@ -19,15 +19,15 @@ I enjoy understanding how systems work internally, experimenting in practical la
 ## 🧭 Focus areas
 
 - GNU/Linux system administration
-- Network protocols and infrastructure
-- Netfilter, nftables and connection tracking
+- Networking
+- Blue Team Security
 - Linux security and hardening
 - Hands-on labs and technical documentation
 
 ## 🛠️ Technologies & tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,bash,python,docker,git,github,vim&perline=8" alt="Linux, Debian, Bash, Python, Docker, Git, GitHub and Vim">
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vim&perline=8" alt="Linux, Bash, Docker, Git, and Vim">
 </p>
 
 **Also working with:** `Wireshark` · `tcpdump` · `Netfilter` · `nftables` · `conntrack` · `LXC` · `KVM` · `TCP/IP` · `SSH`
@@ -36,7 +36,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 
 | Project | Description |
 |---|---|
-| [ciberlabs](https://github.com/itorreiroc/ciberlabs) | Practical labs in cybersecurity and Linux systems administration. |
+| [Cyberlabs](https://github.com/itorreiroc/cyberlabs) | Practical labs in cybersecurity and Linux systems administration. |
 | [Wireshark – BTJA exercise](https://github.com/itorreiroc/ciberlabs/tree/main/wireshark/ejercicio-BTJA) | Network traffic analysis and protocol inspection. |
 
 <!-- When the scripts repository is public, add it as a new row in this table. -->
@@ -50,7 +50,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
 ## 📫 Connect
 
 - [GitHub](https://github.com/itorreiroc)
-- [LinkedIn](https://www.linkedin.com/) <!-- Replace with your personal LinkedIn profile URL -->
+- [LinkedIn](https://www.linkedin.com/in/iñaki-torreiro-cabañas-04440b348)
 
 ---
 
