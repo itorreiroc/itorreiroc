@@ -31,15 +31,12 @@ I enjoy understanding how systems work internally, experimenting in practical la
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vim&perline=8" alt="Linux, Bash, Docker, Git, and Vim">
 </p>
 
-**Also working with:** `Wireshark` · `tcpdump` · `Netfilter` · `nftables` · `LXC` · `KVM` · `SSH`
+## :microscope: Technical Projects
 
-## 🔬 Technical labs & projects
+Explore my technical labs and practical exercises:
 
-| Project | Description |
-|---|---|
-| [Cyberlabs](https://github.com/itorreiroc/cyberlabs) | Practical labs in cybersecurity and Linux systems administration. |
-| [BTJA Exercises Blue Team Security](https://github.com/itorreiroc/cyberlabs/tree/main/BTJA) | Network traffic analysis and protocol inspection. |
-| [Netfilter - nftables](https://github.com/itorreiroc/cyberlabs/tree/main/nftables) | Low level firewall using nftables, conntrack and Netfilter, the Linux kernel intregrated packet filtering system. |
+- [Cyberlabs](https://github.com/itorreiroc/cyberlabs)
+  Linux system administration, networking and cybersecurity labs.
 
 <!-- When the scripts repository is public, add it as a new row in this table. -->
 
@@ -55,7 +52,6 @@ I enjoy understanding how systems work internally, experimenting in practical la
 - [LinkedIn](https://www.linkedin.com/in/iñaki-torreiro-cabañas-04440b348)
 
 ---
-
 <p align="center">
   <i>Learn by doing. Understand by experimenting. Share by documenting.</i>
 </p>
