@@ -43,12 +43,11 @@ Explore my technical labs and practical exercises:
 ## 🎓 Certifications
 
 - **LPIC-1** — Linux Professional Institute
-- **Linux Essentials** — Linux Professional Institute
 - **Security Essentials** — Linux Professional Institute
+- **Linux Essentials** — Linux Professional Institute
 
 ## 📫 Connect
 
-- [GitHub](https://github.com/itorreiroc)
 - [LinkedIn](https://www.linkedin.com/in/iñaki-torreiro-cabañas-04440b348)
 
 ---
