@@ -9,14 +9,19 @@
 </p>
 
 # Hi, I'm Iñaki Torreiro 👋
+---
 
 ### Linux System Administration · Networking · Cybersecurity
 
 Técnico Superior Administración de Sistemas Informáticos and Técnico Superior Desarrollo de Aplicaciones Informáticas, 
-with more than 15 years of professional experience in the energy sector. I am developing my technical career in 
+with more than 15 years of professional experience in the energy sector. 
+
+I am developing my technical career in 
 GNU/Linux system administration, networking and cybersecurity.
 
 I enjoy understanding how systems work internally, experimenting in practical labs and documenting what I learn.
+
+---
 
 ## 🧭 Focus areas
 
@@ -31,7 +36,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vim&perline=8" alt="Linux, Bash, Docker, Git, and Vim">
 </p>
 
-## :microscope: Technical Projects
+## :gem: Technical Projects
 
 Explore my technical labs and practical exercises:
 
