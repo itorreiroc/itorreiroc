@@ -36,7 +36,7 @@ I enjoy understanding how systems work internally, experimenting in practical la
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vim&perline=8" alt="Linux, Bash, Docker, Git, and Vim">
 </p>
 
-## :gem: Technical Projects
+## :microscope: Technical Projects
 
 Explore my technical labs and practical exercises:
 
